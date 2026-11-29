@@ -44,7 +44,7 @@ spawn_broadcast: >-
   <line-height=100%><size=0.6em>Support your team and clear out enemy factions</color></size>\n
   </line-height>
   </cspace></font></allcaps>
-spawn_broadcast_duration: 0
+spawn_broadcast_duration: 10
 spawn_hint:
 spawn_hint_duration: 0
 custom_inventory_limits: {}
