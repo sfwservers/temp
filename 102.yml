@@ -11,7 +11,7 @@ role_appearance: None
 is_friend_of: []
 health:
   amount: 75
-  maximum: 100
+  maximum: 75
 ahp:
   amount: 25
   limit: 75
