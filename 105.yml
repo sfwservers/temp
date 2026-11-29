@@ -42,10 +42,10 @@ scale:
   y: 1
   z: 1
 spawn_broadcast: >-
-  <allcaps><font="RobotoMono"><cspace=0.1em>\n<line-height>
+  <allcaps><font="RobotoMono"><cspace=0.1em>\n
   <size=1em>You are a <color=#ffff7c><b>Research Supervisor</b></color></size>\n
   <size=0.5em>Cooperate with other Foundation Staff to escape the facility</size>
-  </line-height></cspace></font></allcaps>
+  </cspace></font></allcaps>
 spawn_broadcast_duration: 10
 spawn_hint: 
 spawn_hint_duration: 0
