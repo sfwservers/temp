@@ -76,5 +76,5 @@ spawn_settings:
   - FacilityGuard
   spawn_points: []
   required_permission: []
-custom_flags: 
+custom_flags: []
 ignore_spawn_system: false

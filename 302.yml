@@ -74,5 +74,5 @@ spawn_settings:
   spawn_roles: []
   spawn_points: []
 required_permission: []
-custom_flags: {}
+custom_flags: []
 ignore_spawn_system: false
