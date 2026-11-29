@@ -1,0 +1,82 @@
+[
+  {
+    "Name": "gateBTop",
+    "RoomId": "EZ_GateB(Clone)",
+    "PositionBase": {
+      "First": 1.97607422,
+      "Second": -3.84999847,
+      "Third": -3.46429443
+    },
+    "RotationBase": {
+      "First": 0,
+      "Second": 0,
+      "Third": 0,
+      "Fourth": 0
+    },
+    "RoomRotationBase": {
+      "First": 0,
+      "Second": 180,
+      "Third": 0
+    }
+  },
+  {
+    "Name": "IntercomInside",
+    "RoomId": "EZ_Intercom(Clone)",
+    "PositionBase": {
+      "First": 1.25390625,
+      "Second": 4.85959625,
+      "Third": 5.4765625
+    },
+    "RotationBase": {
+      "First": 0,
+      "Second": -0.0201325249,
+      "Third": 0,
+      "Fourth": 0.999797344
+    },
+    "RoomRotationBase": {
+      "First": 0,
+      "Second": 270,
+      "Third": 0
+    }
+  },
+  {
+    "Name": "EndRoom",
+    "RoomId": "EZ_CollapsedTunnel(Clone)",
+    "PositionBase": {
+      "First": 0,
+      "Second": -0.959640503,
+      "Third": -4.47265625
+    },
+    "RotationBase": {
+      "First": 0,
+      "Second": 0.0148121882,
+      "Third": 0,
+      "Fourth": 0.999890327
+    },
+    "RoomRotationBase": {
+      "First": 0,
+      "Second": 1.00179122E-05,
+      "Third": 0
+    }
+  },
+  {
+    "Name": "Shelter",
+    "RoomId": "EZ_Shelter(Clone)",
+    "PositionBase": {
+      "First": 3.8984375,
+      "Second": -0.959999084,
+      "Third": -2.65234375
+    },
+    "RotationBase": {
+      "First": 0,
+      "Second": 0.907067835,
+      "Third": 0,
+      "Fourth": -0.420984507
+    },
+    "RoomRotationBase": {
+      "First": 0,
+      "Second": 270,
+      "Third": 0
+    }
+  }
+]

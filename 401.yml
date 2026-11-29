@@ -58,14 +58,15 @@ spawn_settings:
   max_players: 1
   min_players: 0
   spawn_chance: 5
-  spawn: RoomsSpawn
+  spawn: SpawnPointSpawn
   spawn_zones: []
-  spawn_rooms: 
-  - EZ_Shelter
-  - EZ_CollapsedTunnel
-  - EZ_GateB
+  spawn_rooms: []
   spawn_roles: []
-  spawn_points: []
+  spawn_points: 
+  - gateBTop
+  - IntercomInside
+  - EndRoom
+  - Shelter
 required_permission: []
 custom_flags: []
 ignore_spawn_system: false
