@@ -7,7 +7,7 @@ badge_name:
 badge_color:
 role: NtfPrivate
 team: FoundationForces
-role_appearance: NtfPrivate
+role_appearance:
 is_friend_of: []
 health:
   amount: 100
