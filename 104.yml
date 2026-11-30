@@ -28,7 +28,7 @@ hume_shield:
 effects: []
 stamina:
   regen_multiplier: 1
-  usage_multiplier: 1.5
+  usage_multiplier: 1.2
   infinite: false
 max_scp330_candies: 2
 can_escape: true
