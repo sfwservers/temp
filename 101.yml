@@ -15,7 +15,7 @@ health:
 ahp:
   amount: 0
   limit: 75
-  decay: 1.20000005
+  decay: 1.20000004
   efficacy: 0.699999988
   sustain: 0
   persistant: false

@@ -79,7 +79,7 @@ custom_flags:
     KeycardType: KeycardCustomMetalCase
     ItemName: CONTAINMENT OFFICER KEYCARD
     HolderName: >-
-      Cont. Officer %displayname%
+      Cont. Officer %displayname% 
     CardLabel: CONT. OFFICER
     PermissionsColor: "#1B1B1B"
     KeycardColor: "#8702FF"

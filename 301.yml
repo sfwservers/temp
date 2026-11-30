@@ -57,7 +57,7 @@ inventory:
 - Medkit
 - Medkit
 custom_items_inventory: 
-- 1201
+- 1201 
 ammo:
   Ammo9x19: 40
   Ammo556x45: 120
