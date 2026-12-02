@@ -1,0 +1,198 @@
+#Let's assign roles (you can modify them and create custom roles below)
+#UserID format is SteamId64Here@steam, DiscordUserIDHere@discord, etc...
+Members:
+ - SomeSteamId64@steam: owner
+ - SomeOtherSteamId64@steam: admin
+ - AnotherSteamId64@steam: admin
+ - SomeDiscordUserId@discord: moderator
+ - 76561197961163199@steam: owner
+ - 76561198105699882@steam: owner
+ - 76561198024822573@steam: owner
+ - 76561198217160056@steam: admin
+ - 76561198342802564@steam: admin
+ - 76561198025418576@steam: admin
+ - 76561199087312044@steam: admin
+ - 76561198848677104@steam: moderator
+ - 76561198870573308@steam: moderator
+ - 76561198320520300@steam: moderator
+ - 76561199094614910@steam: moderator
+ - 76561199185389785@steam: moderator
+ - 76561199078622379@steam: jmoderator
+ - 76561199150690309@steam: jmoderator
+ - 76561199197736170@steam: jmoderator
+ - 76561198941050384@steam: donator
+ - 76561199093707976@steam: janitor
+ - 76561199034464245@steam: janitor
+ - 76561199174052837@steam: janitor
+ - 76561199555878869@steam: janitor
+ - 76561199377562308@steam: smember
+ - 76561199077366717@steam: smember
+ - 76561198396616204@steam: smember
+ - 76561198788411528@steam: member
+ - 76561199232114415@steam: member
+ - 76561199797506514@steam: member
+ - 76561199074250633@steam: member
+ - 76561199812022200@steam: member
+ - 76561198859879761@steam: member
+ - 76561199044019244@steam: member
+ - 76561198430096395@steam: member
+ - 76561199797506514@steam: member
+ - 76561198109906456@steam: member
+ - 76561199292867459@steam: member
+ - 76561198335349067@steam: member
+ - 76561199175577450@steam: member
+
+
+#Should Secret Lab development staff be able to use the Remote Admin?
+enable_staff_access: false
+
+#Should Secret Lab CEO and managers be able to use Remote Admin? (We do not abuse our powers)
+enable_manager_access: true
+
+#Allow remote admin access for the banning team, to allow them searching and fightung cheaters globally
+enable_banteam_access: true
+
+#Enable reserved slots for the banning team (they are restricted by reserved slots limit set in the gameplay config)
+enable_banteam_reserved_slots: true
+
+#Allow the banning team to bypass georestrictions on the server
+enable_banteam_bypass_geoblocking: true
+
+#Let's define roles
+#use color "none" to disable badge
+#you can add own roles too
+#cover means that this local badge is more important than a global badge and will cover it
+#hidden means that this local badge is hiddeny by default (always you can use "hidetag" and "showtag" commands in game console or text-based remote admin)
+#kick_power is the power for kicking and banning that the member of this group has (can be from 0 to 255)
+#required_kick_power is the required kick power to kick or ban a member of this group (can be from 0 to 255)
+
+owner_badge: CEO
+owner_color: aqua
+owner_cover: true
+owner_hidden: false
+owner_kick_power: 255
+owner_required_kick_power: 255
+
+admin_badge: ADMIN - 05 COUNCIL
+admin_color: crimson
+admin_cover: true
+admin_hidden: false
+admin_kick_power: 3
+admin_required_kick_power: 3
+
+smoderator_badge: ADMIN - SITE DIRECTOR
+smoderator_color: deep_pink
+smoderator_cover: true
+smoderator_hidden: false
+smoderator_kick_power: 1
+smoderator_required_kick_power: 2
+
+moderator_badge: MOD - SITE MANAGER
+moderator_color: blue_green
+moderator_cover: true
+moderator_hidden: false
+moderator_kick_power: 0
+moderator_required_kick_power: 1
+
+jmoderator_badge: MOD - CONTAINMENT ENGINEER
+jmoderator_color: tomato
+jmoderator_cover: true
+jmoderator_hidden: false
+jmoderator_kick_power: 0
+jmoderator_required_kick_power: 1
+
+smember_badge: SUPPORT - RESEARCHER SUPERVISOR
+smember_color: pumpkin
+smember_cover: true
+smember_hidden: false
+smember_kick_power: 0
+smember_required_kick_power: 1
+
+member_badge: VETERAN - REGULATORY INSPECTOR
+member_color: mint
+member_cover: true
+member_hidden: false
+member_kick_power: 0
+member_required_kick_power: 1
+
+donator_badge: DONATOR - O5 AIR COMMAND
+donator_color: aqua
+donator_cover: true
+donator_hidden: false
+donator_kick_power: 0
+donator_required_kick_power: 1
+
+janitor_badge: TRIAL MOD - CONTAINMENT AGENT
+janitor_color: magenta
+janitor_cover: true
+janitor_hidden: false
+janitor_kick_power: 0
+janitor_required_kick_power: 1
+
+#And add them to the roles list
+Roles:
+ - owner
+ - admin
+ - smoderator
+ - moderator
+ - jmoderator
+ - smember
+ - member
+ - donator
+ - janitor
+
+#Let's setup permissions for roles
+#More info can be found on our wiki: https://en.scpslgame.com/index.php/Docs:Permissions
+Permissions:
+ - KickingAndShortTermBanning: [owner, admin, smoderator, moderator, jmoderator, janitor]
+ - BanningUpToDay: [owner, admin, smoderator, moderator]
+ - LongTermBanning: [owner, admin, smoderator, moderator]
+ - ForceclassSelf: [owner, admin,smoderator, moderator, jmoderator, janitor, donator]
+ - ForceclassToSpectator: [owner, admin, smoderator, moderator, jmoderator, smember, janitor, donator]
+ - ForceclassWithoutRestrictions: [owner, admin, smoderator, moderator, jmoderator, donator]
+ - GivingItems: [owner,, admin, smoderator, moderator, jmoderator, donator]
+ - WarheadEvents: [owner, admin, smoderator, moderator, jmoderator, donator]
+ - RespawnEvents: [owner, admin, smoderator, moderator, jmoderator, donator]
+ - RoundEvents: [owner, admin, smoderator, moderator, jmoderator, donator]
+ - SetGroup: [owner, admin]
+ - GameplayData: [owner, admin, smoderator, moderator, jmoderator, janitor, donator]
+ - Overwatch: [owner, admin, smoderator, moderator, jmoderator, smember, donator, janitor]
+ - FacilityManagement: [owner, admin, smoderator, moderator, jmoderator, donator]
+ - PlayersManagement: [owner, admin, smoderator, moderator, jmoderator, janitor, donator]
+ - PermissionsManagement: [owner]
+ - ServerConsoleCommands: [owner]
+ - ViewHiddenBadges: [owner, admin, smoderator, moderator, jmoderator, smember, member,donator]
+ - ServerConfigs: [owner, admin]
+ - Broadcasting: [owner, admin, smoderator, moderator, jmoderator, smember, donator]
+ - PlayerSensitiveDataAccess: [owner, admin, smoderator, moderator, jmoderator, donator]
+ - Noclip: [owner, admin, smoderator, moderator, jmoderator, janitor, donator]
+ - AFKImmunity: [owner, admin, smoderator, moderator, jmoderator, janitor, donator]
+ - AdminChat: [owner, admin, smoderator, moderator, jmoderator, smember, janitor, donator]
+ - ViewHiddenGlobalBadges: [owner, admin, smoderator, moderator, jmoderator, janitor, donator]
+ - Announcer: [owner, admin, smoderator, moderator, jmoderator, donator]
+ - Effects: [owner, admin, smoderator, moderator, jmoderator, donator]
+ - FriendlyFireDetectorImmunity: [owner, admin, smoderator, moderator, jmoderator, donator]
+ - FriendlyFireDetectorTempDisable: [owner, admin, donator]
+
+#Set to "none" in order to disable password.
+#WE DON'T RECOMMEND USING PASSWORD!!!
+#SETUP STEAMID AUTHENTICATION INSTEAD (of the top of this config file)!
+override_password: none
+override_password_role: owner
+
+#Allows running central server commands (they are prefixed with "!") using "sudo"/"cron" command in RA (requires ServerConsoleCommands permission).
+#Don't turn on unless you fully trust all people with this permission, they needs to run that commands from RA and you know what are you doing
+allow_central_server_commands_as_ServerConsoleCommands: false
+
+# Should the GUI-Based RA use the predefined ban templates below?
+enable_predefined_ban_templates: true
+
+# Here you can define ban templates for your staff members to use in-game. This can always be overriden by choosing the "Custom" ban tab
+# FORMAT: - [Duration in seconds, Reason]
+# **Note** The reason cannot contain any commas or it will break the parsing!
+PredefinedBanTemplates:
+ - [0, Consider this a warning!]
+ - [3600, Mic Spamming]
+ - [86400, Team Killing (Minor Offence)]
+ - [604800, Team Killing (Major Offence)]
+ - [1577000000, Abusing Exploits]
