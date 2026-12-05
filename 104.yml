@@ -7,7 +7,7 @@ badge_name:
 badge_color: 
 role: ClassD
 team: ClassD
-role_appearance:
+role_appearance: None
 is_friend_of: []
 health:
   amount: 100

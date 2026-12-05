@@ -67,7 +67,7 @@ spawn_settings:
   - ClassD
   max_players: 1
   min_players: 1
-  spawn_chance: 70
+  spawn_chance: 0
   spawn: RoomsSpawn
   spawn_zones: []
   spawn_rooms: 
